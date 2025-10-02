@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+
+    background-color: #02274e;
+    color: #fff;
+    padding: 15px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo{
+    font-size: 42px;
+}
+
+.menus a{
+    color: #fff;
+    text-decoration: nome;
+    font-weight: bold;
+    margin: 30px;
+}
+main {
+    margin: 0 50px;
+}
+.imagens {
+    display: flex;
+}
+.imagens a {
+    margin: 100px;
+}
+.imagens a img {
+    width: 200px;
+    height: 120px;
+   
+}
+.titulos {
+    margin: 5px 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
